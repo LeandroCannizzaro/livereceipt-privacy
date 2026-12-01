@@ -67,10 +67,17 @@ Data is used only to provide the features described, which you choose to use.
 
 ## Retention and deletion
 
-Data on your device is kept until you delete it. Deleting a receipt in the app removes it from the archive, but
-**image and PDF files may remain** in the app's storage. To delete everything, use Android Settings › Apps ›
-LiveReceipt › Storage › Clear data, or uninstall the app. Backups are managed from your Google account; copies sent to
-third parties must be requested from them.
+Data on your device is kept until you delete it. Deleting a receipt in the app deletes its images, its PDF and its
+copies in the session archive; with the last receipt of a closed session the whole session folder is deleted. At startup
+the app also removes files left without a receipt (for example after deletions made with earlier versions or after
+cancelled captures), if they have not changed for at least an hour.
+
+**These may remain:** PDFs that collect several receipts, .zip files already exported, the diagnostic data of a session
+that still has other receipts or never saved one, and anything you have sent or shared. Earlier test versions did not
+delete the files: please update the app.
+
+To delete everything the app keeps on the device, use Android Settings › Apps › LiveReceipt › Storage › Clear data, or
+uninstall the app. Backups are managed from your Google account; for copies sent to third parties, ask them.
 
 ## Security
 

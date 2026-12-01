@@ -69,10 +69,18 @@ I dati servono solo al funzionamento delle funzioni descritte, che scegli tu di 
 
 ## Conservazione e cancellazione
 
-I dati sul dispositivo restano finché non li cancelli. Eliminare uno scontrino nell'app lo toglie dall'archivio, ma
-**i file delle immagini e dei PDF possono restare** nella memoria dell'app. Per cancellare tutto usa
-Impostazioni di Android › App › LiveReceipt › Spazio di archiviazione › Cancella dati, oppure disinstalla l'app.
-Eventuali copie di backup si gestiscono dal tuo account Google; le copie inviate a terzi vanno richieste a loro.
+I dati sul dispositivo restano finché non li cancelli. Eliminando uno scontrino nell'app si cancellano le sue immagini,
+il suo PDF e le sue copie nell'archivio delle sessioni; con l'ultimo scontrino di una sessione già chiusa si cancella
+l'intera cartella della sessione. All'avvio l'app rimuove anche i file rimasti senza scontrino (per esempio dopo
+eliminazioni fatte con versioni precedenti o acquisizioni annullate), se non sono stati modificati da almeno un'ora.
+
+**Possono invece restare:** i PDF che riuniscono più scontrini, i file .zip già esportati, i dati diagnostici di una
+sessione che ha ancora altri scontrini o che non ne ha mai salvato uno, e ciò che hai inviato o condiviso. Le versioni
+di test precedenti non cancellavano i file: aggiorna l'app.
+
+Per cancellare tutto ciò che l'app conserva sul dispositivo usa Impostazioni di Android › App › LiveReceipt ›
+Spazio di archiviazione › Cancella dati, oppure disinstalla l'app. Eventuali copie di backup si gestiscono dal tuo
+account Google; per le copie inviate a terzi rivolgiti a loro.
 
 ## Sicurezza
 
